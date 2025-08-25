@@ -1,0 +1,11 @@
+.app {
+  height: 100vh;
+  padding: 2.4rem;
+  overscroll-behavior-y: none;
+  display: flex;
+  position: relative;
+}
+
+.app > * {
+  flex: 1; /* Make each direct child take equal width */
+}
